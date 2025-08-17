@@ -1,0 +1,23 @@
+import React from "react";
+import { company_logos } from "../assets/assets";
+
+const TruestBy = () => {
+  return (
+    <div className="flex flex-col items-center px-4 sm:px-12 lg:px-24 xl:px-40 gap-10 text-gray-700 dark:text-white/80">
+      <h3 className="font-semibold">Trusted by Leading Companies</h3>
+
+      <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-10 m-4">
+        {company_logos.map((logo, index) => (
+          <img
+            key={index}
+            src={logo}
+            alt=""
+            className="h-6 sm:h-8 max-w-[100px] object-contain dark:drop-shadow-xl"
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default TruestBy;
